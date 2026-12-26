@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Gapday · Student cash flow lab</title><link rel="stylesheet" href="style.css"><body>
+<header><strong><svg width="33" height="33" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#d3f66c"/><path d="M6 10h8v16h8V15h8" fill="none" stroke="#173632" stroke-width="4"/></svg>Gapday</strong><span>STUDENT CASH FLOW LAB</span><button id="reset">Reset sample</button><button id="export">Export CSV ↓</button></header>
+<main><div class="head"><div><small>28-DAY SIMULATION &nbsp; / &nbsp; INR</small><h1>Will your money last until payday?</h1></div><span class="local">● &nbsp; Offline · No account</span></div>
+<div class="layout"><aside><h2>Monthly setup</h2><div id="fields"></div><div class="slider"><label for="late">Stipend delay</label><b id="delay"></b><input type="range" id="late" min="0" max="14"><div class="ends"><span>On time</span><span>+14 days</span></div></div><p id="error" role="alert"></p><p>Use sample amounts only. Changes stay in this tab until you reset or reload.</p></aside>
+<section><div id="results" aria-live="polite"></div><article><div class="bar"><h2>Daily balance</h2><div class="tabs"><button id="chart" aria-pressed="true">Chart</button><button id="ledger" aria-pressed="false">Ledger</button></div></div><div id="view"></div></article>
+<div id="fix"></div></section></div>
+<footer>Educational simulation only. Income posts before bills on the same day. Negative balances show unmet costs. No borrowing, interest or fees beyond the inputs.</footer></main>
+<script src="engine.js"></script><script src="app.js"></script></body></html>
